@@ -1,0 +1,6 @@
+risk_id,milestone_id,threat,likelihood,impact,owner,response
+1,39,Gauge calibration backlog,4,4,QA lead,Reserve reference gauge
+2,40,Carrier availability,3,5,Logistics,Confirm backup carrier
+3,38,Release documents incomplete,3,3,Planner,Check certificates before dispatch
+4,39,Replacement stock shortage,2,5,Buyer,Check buffer inventory
+5,40,Packaging damage,2,2,Stores,Inspect crates before loading

@@ -1,0 +1,7 @@
+case_id,defect,category,hypothesis,whys,evidence,assessment
+1,Surface marks,Machine,Tool wear,[],Pending shop-floor check,Untested
+2,Surface marks,Method,Deburring sequence,[],Pending shop-floor check,Untested
+3,Surface marks,Material,Billet scale,[],Pending shop-floor check,Untested
+4,Surface marks,Manpower,Handling practice,[],Pending shop-floor check,Untested
+5,Surface marks,Measurement,Gauge bias,[],Pending shop-floor check,Untested
+6,Surface marks,Mother Nature,Coolant temperature,[],Pending shop-floor check,Untested
